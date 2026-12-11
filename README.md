@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://user-badge.committers.top/colombia/mikerb95">
-    <img src="https://user-badge.committers.top/colombia/mikerb95.svg" alt="committers.top badge">
-  </a>
-</p>
-
 ## About me
 - Full-stack developer focused on **web applications**, **e-commerce**, and **business platforms**
 - I work across **frontend**, **backend**, **databases**, and **cloud/deployment**
